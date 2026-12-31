@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pymongo
+pydantic
+gtts
+SpeechRecognition
+spacy
+scikit-learn
+python-multipart
+cors
+groq
+python-dotenv
+bcrypt
+python-jose[cryptography]
