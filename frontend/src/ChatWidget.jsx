@@ -50,7 +50,7 @@ const ChatWidget = () => {
 
     try {
       abortControllerRef.current = new AbortController();
-      const res = await axios.post('http://localhost:8000/api/chat', { message: textToSend }, {
+      const res = await axios.post('/api/chat', { message: textToSend }, {
         signal: abortControllerRef.current.signal
       });
       const botResponse = res.data.response;

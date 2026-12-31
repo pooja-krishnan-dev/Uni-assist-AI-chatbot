@@ -1,13 +1,8 @@
 fastapi
 uvicorn
-pymongo
+pymongo[srv]
 pydantic
-gtts
-SpeechRecognition
-spacy
 scikit-learn
-python-multipart
-cors
 groq
 python-dotenv
 bcrypt

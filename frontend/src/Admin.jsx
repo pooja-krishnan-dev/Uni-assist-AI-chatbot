@@ -22,7 +22,7 @@ const Admin = () => {
 
   const fetchFaqs = async () => {
     try {
-      const res = await axios.get('http://localhost:8000/api/admin/faqs', {
+      const res = await axios.get('/api/admin/faqs', {
         headers: getAuthHeaders()
       });
       setFaqs(res.data);
@@ -42,12 +42,12 @@ const Admin = () => {
     
     try {
       if (editingId) {
-        await axios.put(`http://localhost:8000/api/admin/faqs/${editingId}`, newFaq, {
+        await axios.put(`/api/admin/faqs/${editingId}`, newFaq, {
           headers: getAuthHeaders()
         });
         setEditingId(null);
       } else {
-        await axios.post('http://localhost:8000/api/admin/faqs', newFaq, {
+        await axios.post('/api/admin/faqs', newFaq, {
           headers: getAuthHeaders()
         });
       }
@@ -72,7 +72,7 @@ const Admin = () => {
     if (!window.confirm("Are you sure you want to delete this FAQ?")) return;
     
     try {
-      await axios.delete(`http://localhost:8000/api/admin/faqs/${id}`, {
+      await axios.delete(`/api/admin/faqs/${id}`, {
         headers: getAuthHeaders()
       });
       fetchFaqs();
